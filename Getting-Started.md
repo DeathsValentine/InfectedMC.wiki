@@ -2,7 +2,7 @@
 This plugin has 0 dependences, however, Vault is required for economy use.<br>
 A separate plugin is needed as of right now in order to hide player nametags as it got in the way of removing players from the game. If it is requested in the future we will look more into it although it may not be available on all versions.
 
-### First steps
+### Your first game
 1. Delete the placeholder game map/lobby (unless they are the exact same name as what you want) then set at least one of each by using
 
 > /in setWorld/sW
@@ -47,3 +47,10 @@ A separate plugin is needed as of right now in order to hide player nametags as 
 > /lo desDescription/sd [loadout name]
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this will change the description that appears of the specified loadout.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Make sure to look at the loadout commands and permissions page for all the things you can do with loadouts!
+
+6. Go to config.yml and set the number of starting infected, the game time (how long each match lasts), the wait time (how long the queue lasts), the respawn time (time between respawns for infected), and the win rewards.
+
+7. Finally, you should be ready to play! You can use the infected join command to directly join a game or use /in g to bring up the games menu.<br>
+For more details, check out the other pages on the wiki!
