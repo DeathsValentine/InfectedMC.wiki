@@ -52,5 +52,7 @@ A separate plugin is needed as of right now in order to hide player nametags as 
 
 6. Go to config.yml and set the number of starting infected, the game time (how long each match lasts), the wait time (how long the queue lasts), the respawn time (time between respawns for infected), and the win rewards.
 
-7. Finally, you should be ready to play! You can use the infected join command to directly join a game or use /in g to bring up the games menu.<br>
+7. If you want to enable scorekeeping, go to ScoresConfig.yml (inside the Scores folder) and enable what you want to keep track of.
+
+8. Finally, you should be ready to play! You can use the infected join command to directly join a game or use /in g to bring up the games menu.<br>
 For more details, check out the other pages on the wiki!
