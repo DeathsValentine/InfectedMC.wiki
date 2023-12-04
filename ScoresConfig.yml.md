@@ -1,4 +1,5 @@
-`#Configure which scores should be tracked. More info on the wiki () or discord ()
+```
+#Configure which scores should be tracked. More info on the wiki () or discord ()
 
 # Games won as survivor
 survivor-games-won: true
@@ -17,4 +18,4 @@ games-played: true
 
 # Number of players listed in the leaderboards
 leaderboard-amount: 3
-`
+```
